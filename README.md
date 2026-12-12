@@ -1,3 +1,4 @@
 # machine-learning-datatalks-homework
 
-Hello World
+It is a repository for uploading homeworks.
+
